@@ -10,7 +10,7 @@ export const loginTestData: LoginData[] = [
     {
         testName: 'Valid Login',
         username: 'STU-00015',
-        password: 'Gunavicky@223',
+        password: 'Gunavicky@22',
         expectedResult: 'success'
     },
     
