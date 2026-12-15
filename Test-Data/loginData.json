@@ -1,0 +1,31 @@
+[
+
+    {
+        "testCase": "Valid Login",
+        "username": "STU-00015",
+        "password": "Gunavicky@223",
+        "expectedResult": "success"
+    },
+
+    {
+        "testCase": "Invalid Username",
+        "username": "INVALID-USER",
+        "password": "Test@123",
+        "expectedResult": "failure"
+    },
+
+    {
+        "testCase": "Invalid Password",
+        "username": "STU-00015",
+        "password": "WrongPassword@123",
+        "expectedResult": "failure"
+    },
+
+    {
+        "testCase": "Invalid Username and Password",
+        "username": "INVALID-USER",
+        "password": "WrongPassword@123",
+        "expectedResult": "failure"
+    }
+
+]
