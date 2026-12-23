@@ -1,6 +1,6 @@
 import { test, expect, Page } from '@playwright/test';
 
-import { LoginPage } from './../Pages/loginPage';
+import { loginTestData } from './../Test-Data/loginData';
 
 import LoginTestData from './../Test-Data/loginData.json' with {type :  'json'};
 
