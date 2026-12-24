@@ -1,7 +1,6 @@
 
 import { test, expect } from '@playwright/test';
 
-
 test('launch chrome', async ({page}) => {
   await page.goto('https://www.saucedemo.com/')
   await expect(page.getByRole('button' , {name : 'login'})).toBeVisible()

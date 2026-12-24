@@ -2,7 +2,7 @@ import { test as base, expect } from '@playwright/test';
 
 // Import all four Page Object Model classes
 
-import { LoginPage } from '../pages/loginPage';
+import { LoginPage } from '../Pages/loginPage';
 // import { ProductsPage } from '../pages/ProductsPage';
 // import { CartPage } from '../pages/CartPage';
 // import { CheckoutPage } from '../pages/CheckoutPage';

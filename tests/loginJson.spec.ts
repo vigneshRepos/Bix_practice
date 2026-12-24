@@ -1,15 +1,11 @@
-import { test, expect, Page } from '@playwright/test';
-
-import { loginTestData } from './../Test-Data/loginData';
+import {test , expect} from '../fixtures/customfixtures'
 
 import LoginTestData from './../Test-Data/loginData.json' with {type :  'json'};
 
+
 for (const data of LoginTestData) {
 
-    test(data.testCase, async ({ page }) => {
-
-        // Create LoginPage Object
-        const loginPage = new LoginPage(page);
+    test(data.testCase, async ({ page, loginPage }) => {
 
         // Navigate to Login Page
         await loginPage.navigate();

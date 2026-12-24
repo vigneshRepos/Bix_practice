@@ -4,7 +4,7 @@ pipeline {
 
     options{
         timestamps()
-        timeout(time : 30 , unit : "MINUTES")
+        timeout(time : 10 , unit : "MINUTES")
     }
 
     stages {
@@ -33,7 +33,7 @@ pipeline {
         stage('Run Automation Tests') {
             steps {
                 echo 'Executing Playwright tests'
-                bat 'npx playwright test login.spec.ts'
+                bat 'npx playwright test'
             }
         }
 
