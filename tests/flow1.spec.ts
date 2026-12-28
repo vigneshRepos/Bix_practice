@@ -23,6 +23,8 @@ test('Login and verify all sidebar navigation', async ({ page }) => {
 
         console.log(`${data.menu} navigation verified`);
 
+        console.log('verified')
+
     }
 
 });
