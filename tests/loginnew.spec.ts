@@ -25,6 +25,8 @@ test('Login with jenkins credentails', async ({ page }) => {
 
    const user = process.env.APP_USERNAME!
    const pass = process.env.APP_PASSWORD!
+   console.log(user)
+   console.log(pass)
 
    await page.goto(`${process.env.BASE_URL}/student-portal/login`);
 
