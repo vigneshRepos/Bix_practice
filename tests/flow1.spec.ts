@@ -10,7 +10,8 @@ test('Login and verify all sidebar navigation', async ({ page }) => {
     const loginpage = new LoginPage(page);
 
     await loginpage.navigate();
-    await loginpage.login('STU-00015', 'Gunavicky@223');
+    //await loginpage.login('STU-00015', 'Gunavicky@223');
+    //await loginpage.login(process.env.USERNAME , process.env.PASSWORD)
 
     // Sidebar navigation
     const sidebar = new SidebarPage(page);

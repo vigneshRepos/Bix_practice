@@ -13,6 +13,7 @@
     "@types/node": "^26.6.12"
   },
   "dependencies": {
+    "dotenv": "^18.0.10",
     "xlsx": "^0.18.5"
   }
 }
